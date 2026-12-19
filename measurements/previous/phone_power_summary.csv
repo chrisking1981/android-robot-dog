@@ -1,0 +1,6 @@
+phase,samples_after_warmup,mean_battery_discharge_ma,median_battery_discharge_ma,mean_estimated_battery_power_w,median_estimated_battery_power_w,max_sample_estimated_battery_power_w
+connected_idle_start,17,448.25,343.75,1.926,1.477,5.932
+servo_polling,17,356.57,313.28,1.532,1.346,2.575
+camera_color_and_depth,25,923.81,905.47,3.970,3.891,4.643
+camera_and_servo_polling,25,956.78,910.16,4.111,3.911,5.529
+connected_idle_end,16,473.05,471.48,2.033,2.026,2.827

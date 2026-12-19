@@ -1,0 +1,12 @@
+run,stream,width_px,height_px,target_fps,measured_fps,complete_frames,measurement_seconds,other_packets,empty_packets,frame_interval_p95_ms,frame_interval_max_ms,valid_depth_percent,calculated_payload_mb_s,estimated_missed_intervals
+concurrent_profile_1,depth_z16,640,480,30,30.02,211,6.995,0,210,35.06,36.74,80.93,18.45,0
+concurrent_profile_1,color_yuy2,640,480,15,14.98,105,6.940,0,0,68.45,71.47,,9.21,0
+concurrent_profile_2,depth_z16,640,480,30,29.98,211,7.004,0,210,34.95,37.47,80.13,18.42,0
+concurrent_profile_2,color_yuy2,640,480,30,29.98,210,6.971,0,0,36.05,42.21,,18.42,0
+concurrent_profile_3,depth_z16,640,480,15,14.99,106,7.005,0,105,68.26,68.78,79.82,9.21,0
+concurrent_profile_3,color_yuy2,640,480,15,14.99,105,6.938,0,0,70.76,78.35,,9.21,0
+concurrent_profile_4,depth_z16,640,480,30,30.03,452,15.019,0,451,34.95,37.26,81.74,18.45,0
+camera_only_repeat,depth_z16,640,480,30,29.97,421,14.012,0,420,34.78,36.71,82.10,18.42,0
+camera_only_repeat,color_yuy2,640,480,30,29.97,420,13.979,0,0,35.99,38.56,,18.42,0
+camera_plus_servo_poll_repeat,depth_z16,640,480,30,29.98,421,14.007,0,420,34.79,38.91,42.93,18.42,0
+camera_plus_servo_poll_repeat,color_yuy2,640,480,30,29.99,420,13.971,0,0,36.07,40.50,,18.43,0

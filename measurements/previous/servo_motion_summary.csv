@@ -1,0 +1,4 @@
+servo_id,samples,start_steps,outbound_steps,final_steps,outbound_travel_degrees,return_error_degrees,peak_current_register,peak_current_estimate_ma,min_servo_voltage_v,max_servo_temperature_c,torque_disabled_at_end
+1,70,10,234,11,19.6875,0.0879,3,19.5,5.0,,true
+2,70,4092,3866,4090,19.8633,0.1758,2,13.0,5.0,30,true
+3,70,4,229,6,19.7754,0.1758,3,19.5,5.0,29,true
