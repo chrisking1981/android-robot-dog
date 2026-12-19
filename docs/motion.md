@@ -31,3 +31,20 @@ adb shell 'run-as nl.robot.d435shot touch files/motion20 && am start -S -n nl.ro
 ```sh
 adb exec-out run-as nl.robot.d435shot cat files/motion.csv > build/motion.csv
 ```
+
+## What the phone can measure
+
+The S24 FE reads the Android battery gauge and the servos' internal current feedback. Motor power enters through a separate 5 V supply. Neither reading measures that supply's total current. The phone gauge includes other phone activity and USB-powered peripherals. The [STS register description](https://pypi.org/project/feetech-cli/) identifies register 69 as motor phase feedback with a nominal scale of 6.5 mA per count.
+
+The [stationary readings](../measurements/chain/status.csv) were zero counts on all three servos. During each separate excursion, the largest sampled value was two counts (about 13 mA of indicated motor current). The sampling interval was about 70 ms. Adding three such maxima or multiplying them by 12 cannot establish the peak or average supply current.
+
+For context, the [C001 datasheet, page 3](https://files.seeedstudio.com/products/Feetech/108090023_STS3215-C001_Datasheet.pdf#page=3) gives these **reference values at 7.4 V**. The totals assume identical conditions across all units. The physical experiment used 5 V.
+
+| Condition | One | Three | Twelve |
+|---|---:|---:|---:|
+| Stopped, idle | 21 mA | 63 mA | 252 mA |
+| Running without load | 150 mA | 450 mA | 1.8 A |
+| Rated load | 650 mA | 1.95 A | 7.8 A |
+| Stall specification | 2.5 A | 7.5 A | 30 A |
+
+Avoid deliberate stalls. To measure aggregate draw, use a metered bench supply instead of the wall adapter with power off during the change. Keep the test voltage unchanged. For short transients use an appropriately rated inline current logger. The phone can display external readings if a meter provides a supported data connection.
